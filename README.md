@@ -1,4 +1,5 @@
 # Developer MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/VertexStudio/developer)](https://archestra.ai/mcp-catalog/vertexstudio__developer)
 
 A general purpose Model Context Protocol (MCP) server that provides comprehensive developer tools for file editing, shell command execution, and screen capture capabilities. Built using the [rmcp](https://github.com/modelcontextprotocol/rmcp) crate.
 
