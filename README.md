@@ -312,3 +312,8 @@ cargo run toolbox | jq .
 - [Model Context Protocol](https://modelcontextprotocol.io/) - The protocol specification
 - [Claude Desktop](https://claude.ai/download) - Official Claude desktop application
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Official MCP server implementations
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/vertexstudio-developer).
+
